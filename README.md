@@ -121,14 +121,6 @@ LLMs (OpenAI, Anthropic) • MCP Servers • RAG Pipelines • Vector DBs • Cu
 
 ---
 
-### 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rsharma093&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rsharma093&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
 ### 🤝 Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/rsharma093)
