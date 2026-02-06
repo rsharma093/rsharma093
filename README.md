@@ -1,6 +1,8 @@
 # Rahul Sharma
 
-### Platform Architect | System Design | Distributed Systems
+# Rahul Sharma
+
+### Platform Architect | System Design | Distributed Systems | AI & Agents
 
 Designing systems at scale — 2.5M+ users • 50M+ requests/day • 99.9% uptime
 
@@ -11,6 +13,7 @@ Designing systems at scale — 2.5M+ users • 50M+ requests/day • 99.9% uptim
 - **Architect** — Scalable microservices, event-driven systems, API design
 - **Build** — Real-time platforms, low-latency systems, WebSocket infrastructure
 - **Scale** — Horizontal scaling, sharding, multi-layer caching, Kubernetes
+- **AI & Agents** — LLMs, MCP servers, AI-powered development, autonomous agents
 - **Operate** — SLOs, distributed tracing, incident response, cost optimization
 
 ---
@@ -54,11 +57,28 @@ AWS (Lambda, Step Functions, EC2, SQS, S3) • Kubernetes • Docker • Terrafo
 CI/CD (Jenkins, GitHub Actions) • Datadog • Grafana • PagerDuty • Distributed Tracing • SLOs/SLIs
 ```
 
-**AI & Tooling**
+**AI & Agents**
 
 ```
-Gen AI • LLMs • MCP Servers • AI-Powered Development
+LLMs (OpenAI, Anthropic) • MCP Servers • RAG Pipelines • Vector DBs • Cursor AI • Lovable AI
 ```
+
+---
+
+### 🤖 AI & Agents
+
+| Area | Expertise |
+|------|-----------|
+| **LLMs** | Prompt engineering, RAG pipelines, fine-tuning, embeddings |
+| **AI Agents** | MCP servers, autonomous agents, tool-calling, agent orchestration |
+| **AI-Powered Dev** | Cursor AI, Lovable AI, AI code review, automated suggestions |
+| **Integration** | LLM APIs (OpenAI, Anthropic), vector databases, semantic search |
+
+**What I've Built with AI:**
+- MCP servers for AI-powered code reviews
+- AI-driven post-analysis systems for real-time insights
+- Org-wide AI enablement (40% efficiency gains with Cursor AI)
+- Autonomous agent workflows for development automation
 
 ---
 
@@ -90,6 +110,10 @@ Gen AI • LLMs • MCP Servers • AI-Powered Development
 📦 **system-design-patterns** — Production-tested design patterns with code examples
 
 📦 **microservices-template** — Battle-tested starter kit (Node.js/Python)
+
+📦 **mcp-code-review** — MCP server for AI-powered automated code reviews
+
+📦 **ai-agent-toolkit** — Framework for building autonomous AI agents with tool-calling
 
 📦 **realtime-architecture** — WebSocket + Redis Pub/Sub reference implementation
 
